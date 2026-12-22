@@ -1,0 +1,7 @@
+/* [EN] Calm sage and parchment tokens with readable contrast and no motion. [PT] Tons calmos de sálvia e pergaminho, com contraste legível e sem animações. */
+@import "tailwindcss";
+@theme { --color-paper: #f1ead8; --color-sheet: #fbf9f2; --color-line: #d5c7ad; --color-sage: #3b6255; --color-mist: #cbded3; --color-ink: #2f2c25; --color-high: #8c3b2e; --color-medium: #725000; --color-low: #2f5775; }
+body { background: var(--color-paper); color: var(--color-ink); font-family: "Atkinson Hyperlegible", Verdana, sans-serif; }
+.tiptap { min-height: 55vh; padding: 1.5rem; line-height: 1.8; }
+.tiptap p { margin-bottom: 1em; }
+:focus-visible { outline: 3px solid var(--color-sage); outline-offset: 2px; }

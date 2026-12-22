@@ -1,0 +1,110 @@
+{
+  "C01": {
+    "pattern": "\\b(testament to|pivotal|groundbreaking|transformative|plays? a (crucial|vital) role)\\b",
+    "example": "This is a testament to our work.",
+    "counterexample": "This shows our work.",
+    "exceptions": [
+      "Literal award citation"
+    ],
+    "detection": "regex"
+  },
+  "C03": {
+    "pattern": "\\b(sheds light on|speaks volumes|raises important questions)\\b",
+    "example": "The delay speaks volumes.",
+    "counterexample": "The delay was two days.",
+    "exceptions": [
+      "Quoting others"
+    ],
+    "detection": "regex"
+  },
+  "C04": {
+    "pattern": "\\b(experts (say|believe|argue)|studies (show|suggest)|many (people )?(say|believe))\\b",
+    "example": "Experts say it works.",
+    "counterexample": "Dr. Lee measured a 4% gain.",
+    "exceptions": [
+      "Named source follows"
+    ],
+    "detection": "regex"
+  },
+  "C06": {
+    "pattern": "\\b(everyone knows|it is widely (known|accepted)|throughout history|in today's world)\\b",
+    "example": "Everyone knows cats sleep.",
+    "counterexample": "My cat sleeps a lot.",
+    "exceptions": [
+      "Cited evidence"
+    ],
+    "detection": "regex"
+  },
+  "C08": {
+    "pattern": "\\b(this (shows|demonstrates|highlights) that|ultimately|in short)\\b",
+    "example": "A rose. This shows that it grew.\nA fern. This shows that it grew.",
+    "counterexample": "A rose. This shows that it grew.",
+    "exceptions": [
+      "Required report format"
+    ],
+    "detection": "regex"
+  },
+  "L01": {
+    "pattern": "\\b(delv|tapestr|leverag|robust|seamless|multifaceted|realm|foster)\\w*",
+    "example": "We leverage a robust tool.",
+    "counterexample": "We use a strong tool.",
+    "exceptions": [
+      "Technical meaning"
+    ],
+    "detection": "regex"
+  },
+  "L02": {
+    "pattern": "\\b(serves? as|stands? as|functions? as|boasts?)\\b",
+    "example": "The hall serves as a library.",
+    "counterexample": "The hall is a library.",
+    "exceptions": [
+      "Literal job or role"
+    ],
+    "detection": "regex"
+  },
+  "L03": {
+    "pattern": "\\bnot (only|just|merely)\\b[^.!?]*?\\bbut\\b( also)?",
+    "example": "It is not only fast but also cheap.",
+    "counterexample": "It is fast and cheap.",
+    "exceptions": [
+      "Real correction"
+    ],
+    "detection": "regex"
+  },
+  "L04": {
+    "pattern": "\\b\\w+, \\w+,? and \\w+\\b",
+    "example": "I like red, green, and blue. We ate rice, beans, and eggs.",
+    "counterexample": "I like red, green, and blue.",
+    "exceptions": [
+      "Real lists of three"
+    ],
+    "detection": "regex"
+  },
+  "L05": {
+    "pattern": "\\b(furthermore|moreover|additionally|in conclusion|it is important to note)\\b",
+    "example": "Moreover, it rained.",
+    "counterexample": "Then it rained.",
+    "exceptions": [
+      "Academic convention"
+    ],
+    "detection": "regex"
+  },
+  "L06": {
+    "pattern": ",\\s+(highlighting|underscoring|emphasizing|showcasing|ensuring|reflecting|demonstrating)\\b",
+    "example": "It grew, highlighting demand. It fell, underscoring risk.",
+    "counterexample": "It grew. Demand was high.",
+    "exceptions": [
+      "Literal actions"
+    ],
+    "detection": "regex"
+  },
+  "L10": {
+    "pattern": null,
+    "example": "I really like trains. I really like maps.",
+    "counterexample": "I like trains. Maps are good too.",
+    "exceptions": [
+      "Intentional anaphora"
+    ],
+    "detection": "distribution"
+  }
+}

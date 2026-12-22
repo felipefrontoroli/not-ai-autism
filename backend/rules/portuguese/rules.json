@@ -1,0 +1,110 @@
+{
+  "C01": {
+    "pattern": "\\b(um testemunho d[eo]|divisor de águas|revolucionári[oa]s?|desempenham? um papel (fundamental|crucial))\\b",
+    "example": "Isso foi um divisor de águas.",
+    "counterexample": "Isso mudou a rotina.",
+    "exceptions": [
+      "Citação literal de prêmio"
+    ],
+    "detection": "regex"
+  },
+  "C03": {
+    "pattern": "\\b(lança luz sobre|diz muito sobre|levanta questões importantes)\\b",
+    "example": "O atraso diz muito sobre a equipe.",
+    "counterexample": "O atraso foi de dois dias.",
+    "exceptions": [
+      "Citação de terceiros"
+    ],
+    "detection": "regex"
+  },
+  "C04": {
+    "pattern": "\\b(especialistas (dizem|afirmam|acreditam)|estudos (mostram|indicam|sugerem)|muitos (dizem|acreditam))\\b",
+    "example": "Especialistas dizem que funciona.",
+    "counterexample": "A Dra. Lima mediu o ganho.",
+    "exceptions": [
+      "Fonte nomeada em seguida"
+    ],
+    "detection": "regex"
+  },
+  "C06": {
+    "pattern": "\\b(todo mundo sabe|é amplamente (sabido|aceito)|ao longo da história|no mundo atual)\\b",
+    "example": "Todo mundo sabe disso.",
+    "counterexample": "Eu sei disso.",
+    "exceptions": [
+      "Evidência citada"
+    ],
+    "detection": "regex"
+  },
+  "C08": {
+    "pattern": "\\b(isso (mostra|demonstra|evidencia) que|em suma|em última análise)\\b",
+    "example": "Há uma rosa. Isso mostra que cresceu.\nHá uma samambaia. Isso mostra que cresceu.",
+    "counterexample": "Isso mostra que cresceu.",
+    "exceptions": [
+      "Formato exigido de relatório"
+    ],
+    "detection": "regex"
+  },
+  "L01": {
+    "pattern": "\\b(tapeçaria|alavanc\\w+|multifacetad[oa]s?|potencializ\\w+|foment\\w+|robust[oa]s?)\\b",
+    "example": "Vamos alavancar uma solução robusta.",
+    "counterexample": "Vamos usar uma solução forte.",
+    "exceptions": [
+      "Sentido técnico"
+    ],
+    "detection": "regex"
+  },
+  "L02": {
+    "pattern": "\\b(serve como|atua como|configura-se como|apresenta-se como|constitui-se)\\b",
+    "example": "O salão serve como biblioteca.",
+    "counterexample": "O salão é uma biblioteca.",
+    "exceptions": [
+      "Função ou cargo literal"
+    ],
+    "detection": "regex"
+  },
+  "L03": {
+    "pattern": "\\bnão (apenas|só|somente)\\b[^.!?]*?\\bmas\\b( também)?",
+    "example": "Não apenas rápido, mas também barato.",
+    "counterexample": "É rápido e barato.",
+    "exceptions": [
+      "Correção real"
+    ],
+    "detection": "regex"
+  },
+  "L04": {
+    "pattern": "\\b\\w+, \\w+ e \\w+\\b",
+    "example": "Gosto de azul, verde e roxo. Comi arroz, feijão e ovo.",
+    "counterexample": "Gosto de azul, verde e roxo.",
+    "exceptions": [
+      "Listas reais de três"
+    ],
+    "detection": "regex"
+  },
+  "L05": {
+    "pattern": "\\b(além disso|ademais|outrossim|em conclusão|é importante (destacar|ressaltar|notar))\\b",
+    "example": "Além disso, choveu.",
+    "counterexample": "Depois choveu.",
+    "exceptions": [
+      "Convenção acadêmica"
+    ],
+    "detection": "regex"
+  },
+  "L06": {
+    "pattern": ",\\s+(destacando|ressaltando|evidenciando|garantindo|refletindo|promovendo|demonstrando)\\b",
+    "example": "Cresceu, destacando a procura. Caiu, evidenciando o risco.",
+    "counterexample": "Cresceu. A procura era alta.",
+    "exceptions": [
+      "Ações literais"
+    ],
+    "detection": "regex"
+  },
+  "L10": {
+    "pattern": null,
+    "example": "Eu gosto de trens. Eu gosto de mapas.",
+    "counterexample": "Gosto de trens. Mapas são bons.",
+    "exceptions": [
+      "Anáfora intencional"
+    ],
+    "detection": "distribution"
+  }
+}
